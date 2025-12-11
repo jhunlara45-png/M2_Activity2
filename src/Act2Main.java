@@ -19,10 +19,13 @@ public class Act2Main {
 		System.out.println("Year: " + c1.getYearmodel());
 		System.out.println("Color: " + c1.getColor());
 		
+		/*
 		System.out.println();
 		System.out.println("Maker: " + c2.getName());
 		System.out.println("Year: " + c2.getYearmodel());
 		System.out.println("Color: " + c2.getColor());
+		*/
+		c2.show();
 	}
-
+	
 }

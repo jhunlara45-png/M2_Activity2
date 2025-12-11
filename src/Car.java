@@ -40,5 +40,12 @@ public class Car {
 			this.color = color;
 		}
 		
+		public void show() {
+			System.out.println();
+			System.out.println("Maker: " + name);
+			System.out.println("Year: " + yearmodel);
+			System.out.println("Color: " + color);
+			
+		}
 
 }
